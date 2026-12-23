@@ -74,7 +74,6 @@
         </ul>
     </div>
 
-    <!-- Hobbies -->
     <div class="section" id="hobbies">
         <h2>My Hobbies</h2>
 
@@ -85,7 +84,6 @@
         </ul>
     </div>
 
-    <!-- Learning Goals -->
     <div class="section" id="goals">
         <h2>My Learning Goals</h2>
 
@@ -98,7 +96,6 @@
         </ol>
     </div>
 
-    <!-- Useful Websites -->
     <div class="section" id="websites">
         <h2 id="google">Useful Websites</h2>
 
@@ -119,7 +116,6 @@
         </a>
     </div>
 
-    <!-- Contact Information -->
     <div class="section" id="contact">
         <h2>Contact Information</h2>
 
@@ -127,8 +123,6 @@
 
         <p>Contact Number: 9748285366</p>
     </div>
-
-    <!-- Footer -->
     <footer>
         <h3>THANK YOU FOR VISITING MY WEBPAGE!</h3>
     </footer>
