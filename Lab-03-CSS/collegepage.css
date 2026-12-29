@@ -58,15 +58,6 @@ main {
   margin-bottom: 28px;
   text-align: center;
 }
-img {
-  display: block;
-  width: 100%;
-  max-width: 700px;
-  height: auto;
-  border-radius: 8px;
-  margin: 0 auto 20px;
-}
-
 .btn {
   display: inline-block;
   margin-top: 14px;
